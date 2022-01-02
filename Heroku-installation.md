@@ -1,0 +1,1 @@
+[Download the installer for Windows and Mac.](https://devcenter.heroku.com/articles/heroku-cli#download-and-install)
